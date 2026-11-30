@@ -24,6 +24,7 @@ class Kernel extends HttpKernel
 
         // Middleware bawaan Laravel
         'admin' => \App\Http\Middleware\AdminMiddleware::class,
+        'customer' => \App\Http\Middleware\CustomerMiddleware::class,
     ];
 
     /**
