@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 30, 2026 at 03:26 PM
+-- Generation Time: Dec 01, 2026 at 03:52 AM
 -- Server version: 10.4.22-MariaDB
 -- PHP Version: 8.1.2
 
@@ -117,11 +117,13 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `remember_token`, `created_at`, `updated_at`, `role`) VALUES
-(1, 'Administrator', 'admin@perizinanvideo.com', NULL, '$2y$12$UHklEjyre5VfbdgIBgyyvuZO4tLtXwYnne91qmPhJJNcLIMMgbBZi', 'DxKLjDd9yJPv3Ata4uJuCJxcqTvXpQDD3UptpqeWxtat7DV45ZublcRbShv0', '2026-11-28 05:01:19', '2026-11-28 09:19:26', 'admin'),
+(1, 'Administrator', 'admin@perizinanvideo.com', NULL, '$2y$12$UHklEjyre5VfbdgIBgyyvuZO4tLtXwYnne91qmPhJJNcLIMMgbBZi', 'ufKyzDPnYsVY4KoaZRLkRJqNwjNAZ965bd8PDXu9HIuc0UN3GqsEKbb1a5XY', '2026-11-28 05:01:19', '2026-11-28 09:19:26', 'admin'),
 (2, 'Customer Testing', 'customer@test.com', NULL, '$2y$12$JJeSpMJ4wWnv3VZfMKfhSeIVuWqdllxxUdz1vq9OXmXNoBmtt6ZaS', NULL, '2026-11-29 03:32:10', '2026-11-29 03:32:10', 'customer'),
 (3, '	Customer Baru Update', 'customerbaru@test.com', NULL, '$2y$12$/GexGuQ/qUZt6bh96hl6iOs2h8yLwVK3MVMAKgcrYSjCB/h15N/ei', NULL, '2026-11-29 05:12:02', '2026-11-29 05:14:14', 'customer'),
 (5, 'customer tes request', 'Customerbarurequest@test.com', NULL, '$2y$12$Ezf1j2ySs92ChjkA0AzJlunInwod1Ic0zsA5SNRTZw2s/3O7eMMfS', NULL, '2026-11-29 18:16:56', '2026-11-29 18:16:56', 'customer'),
-(6, 'Farrah Pearson', 'zohitalyd@mailinator.com', NULL, '$2y$12$pGOSgrSg0ulF/6v/tSTrg.B9KmUga4.glGWwKL8y2F3mSMF4Ga6hq', NULL, '2026-11-30 06:39:36', '2026-11-30 06:39:36', 'customer');
+(6, 'Farrah Pearson', 'zohitalyd@mailinator.com', NULL, '$2y$12$pGOSgrSg0ulF/6v/tSTrg.B9KmUga4.glGWwKL8y2F3mSMF4Ga6hq', NULL, '2026-11-30 06:39:36', '2026-11-30 06:39:36', 'customer'),
+(7, 'Customer Testing', 'customer@perizinanvideo.com', NULL, '$2y$12$8dsKB0JpzcxW99RfsOY.p.jYGKWxGAH5ljXBGa38bHpTmnx06nzeC', NULL, '2026-11-30 19:12:52', '2026-11-30 19:12:52', 'customer'),
+(8, 'Chandler Donovan', 'ruviza@mailinator.com', NULL, '$2y$12$ABiYSdt1XmsUe.mbFPx2Aey9dIzXMwLVXNtJnCpZr4FA5oe5cYXhe', NULL, '2026-11-30 19:16:02', '2026-11-30 19:16:23', 'customer');
 
 -- --------------------------------------------------------
 
@@ -152,7 +154,8 @@ INSERT INTO `videos` (`id`, `title`, `description`, `file_path`, `original_filen
 (3, 'In omnis voluptatum ', 'Eius rerum iusto min', 'videos/QH96P5FtruUDutVIIMVj7hK1yHcxHptQvsDBeO86.mkv', '05-V3421087-Septian.mkv', 52289599, 'video/x-matroska', 1, 1, '2026-11-29 12:06:06', '2026-11-29 12:06:06'),
 (5, 'Pengetesan Video Player', 'Aspernatur natus aut', 'videos/GJfW1CyUqlcHbLWojawc88F7J3XYfeZCfON9imKQ.mp4', 'TesVideoPlayer.mp4', 35977089, 'video/mp4', 1, 1, '2026-11-29 20:36:53', '2026-11-29 20:36:53'),
 (6, 'Tes Player Videoooo', 'Eos dolor occaecat ', 'videos/kc9uRs3oIQXjZKXUqg7L2dfJWGfci8JnaHGfCrGG.mp4', 'PlayerTerbaru.mp4', 9478275, 'video/mp4', 1, 1, '2026-11-30 02:27:02', '2026-11-30 02:27:02'),
-(7, 'NewVideoTes', 'Aut officiis tempori', 'videos/Njd7ovx4ANaE9A8E8IfADH3koJES1jL3O2OyDsLE.mp4', 'PlayerTerbaru.mp4', 9478275, 'video/mp4', 1, 1, '2026-11-30 02:35:17', '2026-11-30 02:35:17');
+(7, 'NewVideoTes', 'Aut officiis tempori', 'videos/Njd7ovx4ANaE9A8E8IfADH3koJES1jL3O2OyDsLE.mp4', 'PlayerTerbaru.mp4', 9478275, 'video/mp4', 1, 1, '2026-11-30 02:35:17', '2026-11-30 02:35:17'),
+(8, 'Ullamco qui omnis de', 'Incidunt est ea eli', 'videos/M4nS6JpKbk9A7Bx6EwIEJ0bD8kshRnUqbkZn5OAo.mp4', 'PlayerTerbaru.mp4', 9478275, 'video/mp4', 0, 1, '2026-11-30 19:17:56', '2026-11-30 19:18:34');
 
 -- --------------------------------------------------------
 
@@ -181,7 +184,8 @@ INSERT INTO `video_accesses` (`id`, `user_id`, `video_id`, `request_id`, `grante
 (1, 2, 2, 2, 1, '2026-11-30 02:09:19', '2026-12-03 02:09:19', NULL, '2026-11-29 19:09:19', '2026-11-29 19:09:19'),
 (2, 1, 5, 4, 1, '2026-11-30 03:39:45', '2026-12-01 03:39:45', NULL, '2026-11-29 20:39:45', '2026-11-29 20:39:45'),
 (3, 2, 5, 5, 1, '2026-11-30 03:49:00', '2026-12-01 03:49:00', NULL, '2026-11-29 20:49:00', '2026-11-29 20:49:00'),
-(4, 2, 7, 6, 1, '2026-11-30 10:41:13', '2026-12-01 10:41:13', NULL, '2026-11-30 03:41:13', '2026-11-30 03:41:13');
+(4, 2, 7, 6, 1, '2026-11-30 10:41:13', '2026-12-01 10:41:13', '2026-12-01 02:40:31', '2026-11-30 03:41:13', '2026-11-30 19:40:31'),
+(5, 2, 6, 7, 1, '2026-12-01 02:41:23', '2026-12-04 02:41:23', '2026-12-01 02:41:51', '2026-11-30 19:41:23', '2026-11-30 19:41:51');
 
 -- --------------------------------------------------------
 
@@ -213,7 +217,9 @@ INSERT INTO `video_requests` (`id`, `user_id`, `video_id`, `status`, `requested_
 (4, 1, 5, 'approved', '2026-11-29 20:38:52', 1, '2026-11-29 20:39:45', 'Dolor animi enim un', '2026-11-29 20:38:52', '2026-11-29 20:39:45'),
 (5, 2, 5, 'approved', '2026-11-29 20:41:12', 1, '2026-11-29 20:49:00', 'Sed culpa aliquid ex tesvideoplayer', '2026-11-29 20:41:12', '2026-11-29 20:49:00'),
 (6, 2, 7, 'approved', '2026-11-30 03:36:47', 1, '2026-11-30 03:41:13', '', '2026-11-30 03:36:47', '2026-11-30 03:41:13'),
-(7, 2, 6, 'pending', '2026-11-30 03:37:05', NULL, NULL, NULL, '2026-11-30 03:37:05', '2026-11-30 03:37:05');
+(7, 2, 6, 'approved', '2026-11-30 03:37:05', 1, '2026-11-30 19:41:23', 'Cek Tes', '2026-11-30 03:37:05', '2026-11-30 19:41:23'),
+(8, 2, 7, 'pending', '2026-11-30 19:43:47', NULL, NULL, NULL, '2026-11-30 19:43:47', '2026-11-30 19:43:47'),
+(9, 2, 6, 'pending', '2026-11-30 19:44:34', NULL, NULL, NULL, '2026-11-30 19:44:34', '2026-11-30 19:44:34');
 
 --
 -- Indexes for dumped tables
@@ -305,25 +311,25 @@ ALTER TABLE `personal_access_tokens`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT for table `videos`
 --
 ALTER TABLE `videos`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT for table `video_accesses`
 --
 ALTER TABLE `video_accesses`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT for table `video_requests`
 --
 ALTER TABLE `video_requests`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
 -- Constraints for dumped tables
