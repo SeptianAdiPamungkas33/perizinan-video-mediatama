@@ -17,7 +17,27 @@ class VideoRequestController extends Controller
             ->latest()
             ->paginate(10);
 
-        return view('customer.videos.index', compact('videos'));
+        $userId = auth()->id();
+
+        // Akses aktif milik customer, dengan video_id sebagai kunci
+        $activeAccesses = VideoAccess::where('user_id', $userId)
+            ->whereNull('revoked_at')
+            ->where('starts_at', '<=', now())
+            ->where('expires_at', '>', now())
+            ->get()
+            ->keyBy('video_id');
+
+        // ID video yang permintaannya masih menunggu persetujuan
+        $pendingVideoIds = VideoRequest::where('user_id', $userId)
+            ->where('status', 'pending')
+            ->pluck('video_id')
+            ->all();
+
+        return view('customer.videos.index', compact(
+            'videos',
+            'activeAccesses',
+            'pendingVideoIds'
+        ));
     }
 
     // Mengajukan permintaan akses video

@@ -237,9 +237,9 @@
                         </p>
 
                         <p class="mt-2 font-semibold text-gray-800">
-                            {{ $videoRequest->access->start_time
-                                    ? \Carbon\Carbon::parse($videoRequest->access->start_time)->format('d M Y, H:i')
-                                    : '-' }}
+                            {{ $videoRequest->access->starts_at
+        ? \Carbon\Carbon::parse($videoRequest->access->starts_at)->format('d M Y, H:i')
+        : '-' }}
                         </p>
                     </div>
 
@@ -282,6 +282,21 @@
                     </div>
 
                 </div>
+
+                {{-- Tombol Cabut Akses --}}
+                @if ($videoRequest->access->status === 'active')
+                <form action="{{ route('admin.accesses.revoke', $videoRequest->access->id) }}"
+                    method="POST"
+                    class="mt-5 border-t border-gray-200 pt-5">
+                    @csrf
+
+                    <button type="submit"
+                        onclick="return confirm('Cabut akses video untuk customer ini? Customer tidak akan bisa menonton lagi.')"
+                        class="w-full rounded-xl bg-red-600 px-4 py-3 text-sm font-semibold text-white transition hover:bg-red-700 sm:w-auto">
+                        Cabut Akses
+                    </button>
+                </form>
+                @endif
             </div>
             @endif
 

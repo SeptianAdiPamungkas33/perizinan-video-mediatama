@@ -144,7 +144,30 @@
                         {{-- Action --}}
                         <div class="mt-auto space-y-3">
 
-                            {{-- Request Permission --}}
+                            @if (isset($activeAccesses[$video->id]))
+
+                            {{-- Akses aktif: tampilkan tombol tonton --}}
+                            <p class="text-xs text-green-700 bg-green-50 border border-green-100 rounded-lg px-3 py-2">
+                                Akses aktif sampai
+                                {{ $activeAccesses[$video->id]->expires_at->format('d-m-Y H:i') }}
+                            </p>
+
+                            <a href="{{ route('customer.videos.watch', $video->id) }}"
+                                class="w-full inline-flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-semibold px-4 py-3 rounded-xl transition">
+                                ▶ Tonton Video
+                            </a>
+
+                            @elseif (in_array($video->id, $pendingVideoIds))
+
+                            {{-- Menunggu persetujuan admin --}}
+                            <button type="button" disabled
+                                class="w-full inline-flex items-center justify-center bg-yellow-100 text-yellow-800 font-semibold px-4 py-3 rounded-xl cursor-not-allowed">
+                                Menunggu Persetujuan Admin
+                            </button>
+
+                            @else
+
+                            {{-- Belum punya akses: ajukan izin --}}
                             <form action="{{ route('customer.videos.request', $video->id) }}"
                                 method="POST">
                                 @csrf
@@ -156,11 +179,7 @@
 
                             </form>
 
-                            {{-- Watch Video --}}
-                            <a href="{{ route('customer.videos.watch', $video->id) }}"
-                                class="w-full inline-flex items-center justify-center border border-gray-300 hover:bg-gray-50 text-gray-700 font-semibold px-4 py-3 rounded-xl transition">
-                                ▶ Buka Pemutar Video
-                            </a>
+                            @endif
 
                         </div>
 

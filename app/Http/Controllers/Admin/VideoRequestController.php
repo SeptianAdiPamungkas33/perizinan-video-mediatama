@@ -85,6 +85,27 @@ class VideoRequestController extends Controller
             ->with('success', 'Permintaan berhasil disetujui.');
     }
 
+    // Mencabut akses video yang masih berlaku
+    public function revoke(VideoAccess $access)
+    {
+        // Hanya akses yang masih aktif yang bisa dicabut
+        if ($access->status !== 'active') {
+            return back()->with(
+                'error',
+                'Akses ini sudah tidak aktif sehingga tidak bisa dicabut.'
+            );
+        }
+
+        $access->update([
+            'revoked_at' => now(),
+        ]);
+
+        return back()->with(
+            'success',
+            'Akses customer berhasil dicabut.'
+        );
+    }
+
     // Menolak permintaan
     public function reject(Request $request, VideoRequest $videoRequest)
     {

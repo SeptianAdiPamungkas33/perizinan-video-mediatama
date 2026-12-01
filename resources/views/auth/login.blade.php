@@ -103,20 +103,6 @@
 
         </form>
 
-        {{-- Register --}}
-        <div class="border-t border-gray-100 pt-5 text-center">
-
-            <p class="text-sm text-gray-500">
-                Belum memiliki akun?
-                <a
-                    href="{{ route('register') }}"
-                    class="font-semibold text-blue-600 hover:text-blue-800 transition">
-                    Daftar sekarang
-                </a>
-            </p>
-
-        </div>
-
         {{-- Footer --}}
         <div class="text-center">
             <p class="text-xs text-gray-400">

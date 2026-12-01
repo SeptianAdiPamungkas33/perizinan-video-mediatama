@@ -111,7 +111,8 @@
                         class="w-full rounded-lg"
                         style="max-height: 75vh; min-height: 250px; background-color: black;">
 
-                        <source src="{{ route('customer.videos.stream', $video->id) }}">
+                        <source src="{{ route('customer.videos.stream', $video->id) }}"
+                            type="{{ $video->mime_type ?? 'video/mp4' }}">
 
                         Browser Anda tidak mendukung pemutar video HTML5.
 

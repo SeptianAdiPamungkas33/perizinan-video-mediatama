@@ -188,11 +188,11 @@
                                 <input type="file"
                                     name="video"
                                     id="video"
-                                    accept=".mp4,.mkv,.webm,.mov,.avi,video/*"
+                                    accept=".mp4,.webm,video/mp4,video/webm"
                                     class="mt-4 block w-full cursor-pointer text-sm text-gray-600 file:mr-4 file:rounded-lg file:border-0 file:bg-amber-500 file:px-4 file:py-2.5 file:text-sm file:font-semibold file:text-white hover:file:bg-amber-600">
 
                                 <p class="mt-2 text-xs text-gray-500">
-                                    Format MP4, MKV, WEBM, MOV, AVI.
+                                    Format MP4 atau WebM
                                     Maksimal 100 MB.
                                 </p>
                             </div>

@@ -49,6 +49,24 @@ class VideoAccess extends Model
         return $this->belongsTo(User::class, 'granted_by');
     }
 
+    // Status akses: active, revoked, expired, atau scheduled
+    public function getStatusAttribute(): string
+    {
+        if ($this->revoked_at !== null) {
+            return 'revoked';
+        }
+
+        if ($this->expires_at <= now()) {
+            return 'expired';
+        }
+
+        if ($this->starts_at > now()) {
+            return 'scheduled';
+        }
+
+        return 'active';
+    }
+
     // Cek apakah akses masih berlaku
     public function isValid()
     {

@@ -150,13 +150,13 @@
                                     </p>
 
                                     <p class="mt-1 text-xs text-gray-500">
-                                        Format MP4, MKV, WEBM, MOV, atau AVI
+                                        Format MP4 atau WebM
                                     </p>
 
                                     <input type="file"
                                         name="video"
                                         id="video"
-                                        accept=".mp4,.mkv,.webm,.mov,.avi,video/*"
+                                        accept=".mp4,.webm,video/mp4,video/webm"
                                         required
                                         class="mt-5 block w-full cursor-pointer text-sm text-gray-600 file:mr-4 file:rounded-lg file:border-0 file:bg-indigo-600 file:px-4 file:py-2.5 file:text-sm file:font-semibold file:text-white hover:file:bg-indigo-700">
 

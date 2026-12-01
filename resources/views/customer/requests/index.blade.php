@@ -225,6 +225,19 @@
                                         Tidak disetujui
                                     </span>
 
+                                    @elseif ($request->status === 'approved')
+
+                                    {{-- Akses habis atau dicabut: bisa ajukan ulang --}}
+                                    <form action="{{ route('customer.videos.request', $request->video_id) }}"
+                                        method="POST">
+                                        @csrf
+
+                                        <button type="submit"
+                                            class="inline-flex items-center bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+                                            Ajukan Ulang
+                                        </button>
+                                    </form>
+
                                     @else
 
                                     <span class="text-sm text-gray-400">
